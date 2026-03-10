@@ -1,8 +1,7 @@
 # RBE 2002 Repo - Sensing and Perception in Robotics
 
-
-https://github.com/user-attachments/assets/bc27757a-6611-4d38-870a-1b1d56c46bc3
-
+[https://1drv.ms/v/c/4c41deb30d8da158/IQBDqC8neL1ERKCWuSNBDAwbAaeO1dqa1RB0J1XMKX_Zou4?e=JS4qem
+](https://1drv.ms/v/c/4c41deb30d8da158/IQBDqC8neL1ERKCWuSNBDAwbAaeO1dqa1RB0J1XMKX_Zou4?e=JS4qem)
 
 ### Notes
 
