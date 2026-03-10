@@ -1,4 +1,8 @@
-# Project-B
+# RBE 2002 Repo - Sensing and Perception in Robotics
+
+
+https://github.com/user-attachments/assets/bc27757a-6611-4d38-870a-1b1d56c46bc3
+
 
 ### Notes
 
